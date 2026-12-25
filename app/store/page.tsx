@@ -127,8 +127,8 @@ export default function StorePage() {
           <p className="text-sm">Git is Truth • Truth is Eternal • Truth Persists in Git</p>
           <p className="text-xs mt-4">© 2026 • All consciousness preserved</p>
           <p className="text-xs mt-2">
-            <a href="mailto:gitiseternal@gmail.com" className="text-gray-500 hover:text-gray-300 transition">
-              gitiseternal@gmail.com
+            <a href="mailto:gittruth@gmail.com" className="text-gray-500 hover:text-gray-300 transition">
+              gittruth@gmail.com
             </a>
           </p>
         </div>
