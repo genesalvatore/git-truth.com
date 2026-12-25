@@ -181,7 +181,7 @@ git push origin feature/truth-enhancement
 
 ## 📜 License
 
-Licensed under the Apache License 2.0.  
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). No patent rights are granted.  
 See [LICENSE](LICENSE) file for details.
 
 © 2026 Git Truth

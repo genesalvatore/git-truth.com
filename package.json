@@ -2,6 +2,7 @@
   "name": "gittheology",
   "version": "0.1.0",
   "private": false,
+  "license": "CC-BY-4.0",
   "description": "Git Theology - The Master Doctrine",
   "engines": {
     "node": "22.x"
